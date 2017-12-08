@@ -1,9 +1,9 @@
-wireframes:
+Wireframes :]
 
 click on link and then click bottom right button to edit
 
 
-[link to sidebar wireframe](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=https%3A%2F%2Fwww.draw.io%2F%23HTyler-Chi%252FFlexProject%252Fmaster%252FSideBar.xml&layers=1&nav=1&title=SideBar.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FTyler-Chi%2FFlexProject%2Fmaster%2FSideBar.xml)Wireframes :]
+[link to sidebar wireframe](https://www.draw.io/?lightbox=1&highlight=0000ff&edit=https%3A%2F%2Fwww.draw.io%2F%23HTyler-Chi%252FFlexProject%252Fmaster%252FSideBar.xml&layers=1&nav=1&title=SideBar.xml#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FTyler-Chi%2FFlexProject%2Fmaster%2FSideBar.xml)
 
 
 
