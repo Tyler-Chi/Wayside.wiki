@@ -1,1 +1,0 @@
-Over this weekend, we hashed out the details of how our project should work, and what the bare minimum goals are if we start running out of time. We also decided that we all want to learn the majority of the full stack, instead of dividing the individual technologies amongst ourselves, so we all did extensive research into Mongo/Mongoose, as well as Express/NodeJS. 
