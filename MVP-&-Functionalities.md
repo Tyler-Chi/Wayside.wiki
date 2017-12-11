@@ -6,3 +6,6 @@
 - [ ] Customers get matched with a driver based on their packages' routes and the drivers' routes 
 - [ ] Drivers can accept and deny delivery requests
 - [ ] Customers can rate drivers
+
+##### Bonus Features
+- [ ] Package size and weight limits for different drivers 
